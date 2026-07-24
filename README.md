@@ -1,10 +1,10 @@
 # Bluetooth Normalizer
 
-Fixes Bluetooth headphones that clip the first ~0.5 s of audio after silence.
-Android suspends the A2DP stream when nothing is playing and the headset powers
-down its amp; waking both back up drops the start of the next sound. This app
-plays a continuous **inaudible 20 Hz tone** (~-54 dBFS) so the stream never
-suspends.
+Fixes Bluetooth headphones that clip the first half-second of audio after
+silence. Android suspends the A2DP stream when nothing is playing and the
+headset powers down its amp; waking both back up drops the start of the next
+sound. This app plays a continuous **inaudible 20 Hz tone** (about −54 dBFS)
+so the stream never suspends.
 
 ## Install
 
