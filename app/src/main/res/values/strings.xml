@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Bluetooth Normalizer</string>
+    <string name="status_on">Keep-alive tone playing (20 Hz, inaudible).\nYour headphones will not clip the start of sounds.</string>
+    <string name="status_off">Idle — the Bluetooth stream will sleep during silence.\nKeep media volume above zero while active.</string>
+    <string name="notification_channel_name">Keep-alive tone</string>
+    <string name="notification_title">Bluetooth keep-alive active</string>
+    <string name="notification_text">Playing an inaudible tone to keep your headphones awake</string>
+    <string name="notification_stop">Stop</string>
+</resources>

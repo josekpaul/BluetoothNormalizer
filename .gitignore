@@ -1,0 +1,16 @@
+# Gradle
+.gradle/
+build/
+
+# Local machine config
+local.properties
+
+# Release signing — never commit
+keystore.properties
+*.keystore
+*.jks
+
+# IDE
+.idea/
+*.iml
+.kotlin/
