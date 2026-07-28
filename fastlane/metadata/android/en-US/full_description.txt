@@ -1,0 +1,19 @@
+Many Bluetooth headphones clip the first half-second of audio after a period
+of silence: Android suspends the A2DP stream when nothing is playing, the
+headset powers down its amplifier, and waking both back up drops the start of
+the next sound.
+
+Bluetooth Normalizer fixes this by playing a continuous, inaudible 20 Hz tone
+(about -54 dBFS) through a foreground service, so the Bluetooth stream never
+suspends and the next notification, voice prompt, or song starts intact.
+
+Features:
+
+* Simple on/off switch, with a persistent notification and Stop action
+* Near-zero CPU use: the audio hardware loops a static half-second buffer
+* Never takes audio focus, so music and podcasts are completely unaffected
+* No ads, no network access, no Bluetooth permissions, no data collection
+
+Notes: keep media volume above zero while active, as some headsets detect
+silence at volume 0 and doze anyway. Keeping the stream alive uses some extra
+battery on both phone and headset, so toggle it off when you don't need it.
